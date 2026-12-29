@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة zi_api_auth_client للغة APL
 
 مكتبة zi_api_auth_client للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `zi_api_auth_client`.
